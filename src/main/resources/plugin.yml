@@ -1,0 +1,4 @@
+name: ChunkWhat
+version: '0.1.0'
+main: net.nocpiun.chunkwhat.Main
+api-version: '1.21'
